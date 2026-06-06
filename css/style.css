@@ -1,0 +1,404 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: rgb(254, 251, 233);
+}
+
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+ul {
+  list-style: none;
+}
+:root {
+  --main-color: rgb(245, 73, 0);
+}
+#navbar {
+  box-shadow: 1px 1px 5px rgb(228, 223, 209);
+  border-bottom: 1px solid rgb(255, 237, 212);
+}
+#navbar .text h1 {
+  font-size: 17px;
+  font-weight: 800;
+}
+#navbar .text p {
+  font-size: 13px;
+  color: rgb(106, 114, 130);
+}
+#navbar .navbar-brand i {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 20px;
+  color: white;
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 97, 0),
+    rgb(252, 58, 46)
+  );
+}
+
+#navbar ul .image {
+  width: 40px;
+  height: 40px;
+}
+#navbar ul .image img {
+  border-radius: 50%;
+  border: solid 2px rgb(255, 184, 106);
+}
+#navbar ul i,
+#navbar span i {
+  color: rgb(76, 81, 93);
+  font-size: 20px;
+  transition: color 0.3s;
+}
+#navbar span i {
+  font-size: 25px;
+}
+#navbar ul li p {
+  transition: color 0.3s;
+}
+#navbar ul li:hover i,
+#navbar ul li:hover p,
+#navbar span i:hover {
+  color: var(--main-color);
+}
+#navbar ul {
+  border-top: solid 1px rgb(255, 237, 212);
+  padding-top: 10px;
+}
+main {
+  padding: 30px;
+}
+.main-rec button i {
+  color: rgb(253, 199, 0);
+}
+.main-rec button h2 {
+  font-size: 15px;
+}
+.main-rec button p {
+  font-size: 13px;
+  color: rgb(106, 114, 130);
+}
+.main-rec .recipe-info .prep i {
+  color: rgb(255, 105, 0);
+}
+.main-rec .recipe-info .cook i {
+  color: rgb(251, 44, 54);
+}
+
+.main-rec .recipe-info .serv i {
+  color: rgb(43, 127, 255);
+}
+.main-rec .recipe-info i {
+  margin-bottom: 9px;
+  font-size: 20px;
+}
+.main-rec .recipe-info h2 {
+  font-size: 15px;
+  font-weight: 700;
+}
+.main-rec .recipe-info p {
+  font-size: 13px;
+  color: rgb(106, 114, 130);
+}
+#back-image {
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  border-top: 13px !important;
+}
+main .divaya i {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 17px;
+  color: rgb(245, 73, 0);
+  background-color: rgb(249, 237, 224);
+  transition: all 0.3s;
+}
+main .divaya i:hover {
+  background-color: rgb(255, 214, 167);
+}
+
+main .divaya .two-button .frist {
+  background-color: rgb(219, 252, 231);
+  color: rgb(0, 130, 54);
+  font-size: 12px;
+}
+main .divaya .two-button .second {
+  background-color: rgb(219, 234, 254);
+  color: rgb(20, 71, 230);
+  font-size: 12px;
+}
+main .divaya .title h2 {
+  font-size: 25px;
+  font-weight: 800;
+}
+main .divaya .title p {
+  font-size: 15px;
+  color: rgb(106, 114, 130);
+}
+main .second-nav .new {
+  position: relative;
+  margin-bottom: 40px !important;
+  background-color: transparent;
+}
+main .second-nav .new::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: -20px;
+  width: 100%;
+  height: 1px;
+  background-color: rgb(231, 237, 249);
+}
+main .second-nav .new .nav-link {
+  color: rgb(92, 103, 119) !important;
+  font-size: 12px;
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  border: none;
+  padding: 0 !important;
+  border-bottom: 2px solid transparent;
+}
+main .second-nav .new .nav-link:hover,
+main .second-nav .new .nav-link:hover.active {
+  color: rgb(44, 54, 71) !important;
+}
+
+main .second-nav .new .nav-link.active {
+  border-bottom: 2px solid var(--main-color) !important;
+  color: var(--main-color) !important;
+  background-color: transparent !important;
+}
+main .ingred {
+  background-color: rgb(255, 250, 235);
+}
+main .ingred .num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background-color: var(--main-color);
+  font-size: 15px;
+  font-weight: 500;
+}
+main .instruction .num {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background-color: rgb(255, 105, 0);
+  font-size: 25px;
+  font-weight: 600;
+}
+main .ingred p {
+  font-size: 15px;
+}
+main .instruction p {
+  font-size: 16px;
+  color: rgb(54, 65, 83);
+}
+main .nutrition .nut-one h2 {
+  font-size: 15px;
+  font-weight: 800;
+}
+main .nutrition .nut-one p {
+  font-size: 12px;
+  color: rgb(54, 65, 83);
+  font-weight: 500;
+}
+main .nutrition .nut-one i {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 17px;
+
+  transition: all 0.3s;
+}
+main .nutrition .nut-one:nth-child(1) i {
+  color: rgb(245, 73, 0);
+  background-color: rgb(249, 237, 224);
+}
+main .nutrition .nut-one:nth-child(2) i {
+  color: rgb(21, 93, 252);
+  background-color: rgb(219, 234, 254);
+}
+main .nutrition .nut-one:nth-child(3) i {
+  color: rgb(208, 135, 0);
+  background-color: rgb(249, 237, 224);
+}
+main .nutrition .nut-one:nth-child(4) i {
+  color: rgb(231, 0, 11);
+  background-color: rgb(255, 226, 226);
+}
+main .nutrition .nut-one:nth-child(5) i {
+  color: rgb(0, 166, 62);
+  background-color: rgb(219, 252, 231);
+}
+main .nutrition .nut-one:nth-child(6) i {
+  color: rgb(230, 0, 118);
+  background-color: rgb(252, 231, 243);
+}
+main .nutrition .nut-one {
+  background-color: rgb(246, 250, 253);
+  padding: 10px;
+  border-radius: 13px;
+}
+main .tips .tip-one {
+  border-left: solid 5px rgb(255, 185, 0);
+  background-color: rgb(255, 251, 235);
+  border-radius: 13px;
+}
+main .tips .tip-one i {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 10px;
+  color: white;
+  background-color: rgb(225, 113, 0);
+}
+.scrolll {
+  max-height: 360px;
+  overflow-y: auto;
+}
+.scrolll::-webkit-scrollbar {
+  width: 6px;
+}
+.scrolll::-webkit-scrollbar-track {
+  background-color: rgb(255, 199, 167);
+  border-radius: 10px;
+}
+.scrolll::-webkit-scrollbar-track:hover {
+  background-color: rgb(180, 102, 83);
+}
+.tab-content button {
+  background-image: linear-gradient(
+    to right,
+    rgb(255, 105, 0),
+    rgb(255, 55, 0)
+  );
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.3s;
+  position: relative;
+}
+.tab-content {
+  position: relative;
+}
+.tab-content::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: 60px;
+  width: 100%;
+  height: 1px;
+  background-color: rgb(233, 233, 233);
+}
+.tab-content button:hover {
+  background-image: linear-gradient(to right, rgb(245, 72, 0), rgb(231, 0, 9));
+  transform: translateY(-3px);
+}
+
+@media (min-width: 992px) {
+  #navbar .text h1 {
+    font-size: 25px;
+    font-weight: 800;
+  }
+  #navbar ul {
+    border: none;
+  }
+  #navbar ul li p {
+    display: none;
+  }
+  #back-image {
+    width: 40%;
+    height: 650px;
+  }
+  .liftt {
+    width: 60%;
+  }
+  main .divaya .title h2 {
+    font-size: 35px;
+    font-weight: 900;
+  }
+  main .divaya .title p {
+    font-size: 20px;
+    color: rgb(106, 114, 130);
+  }
+  .tab-content button {
+    padding: 13px !important;
+  }
+  main .second-nav .new .nav-link {
+    font-size: 16px;
+  }
+  main .tab-content .nutrition .nut-one {
+    width: 48%;
+  }
+  .liftt {
+    max-height: 650px;
+    overflow-y: auto;
+  }
+  .liftt::-webkit-scrollbar {
+    width: 6px;
+  }
+  .liftt::-webkit-scrollbar-track {
+    background-color: rgb(255, 199, 167);
+    border-radius: 10px;
+  }
+  .liftt::-webkit-scrollbar-track:hover {
+    background-color: rgb(180, 102, 83);
+  }
+  .scrolll {
+    height: 330px;
+    overflow-y: auto;
+  }
+  main .nutrition {
+    margin-bottom: 100px;
+  }
+  #back-image {
+    border-top-right-radius: 0 !important;
+    border-bottom-left-radius: 1rem !important;
+    border-top-left-radius: 1rem !important;
+    border-bottom-right-radius: 0 !important;
+  }
+}
